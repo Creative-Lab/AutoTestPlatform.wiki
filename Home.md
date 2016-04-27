@@ -1,1 +1,22 @@
-Welcome to the AutoTestPlatform wiki!
+Welcome to the Jabong_GenericTestAutomationFramework wiki!
+
+* [Overview](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Overview)
+* [Setup Requirements](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/System-Requirements)
+* [Architecture](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Framework-Structure)
+* [TestCase Structuring](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Test-Case-Creation-Model)
+* [Writing First Test Case](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Write-Test-Case)
+* [Object Repository](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Object-Repository)
+* [Usage Of Dynamic Objects](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Dynamic-Objects)
+* [Annotations Support](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Basic-Annotations)
+* [Step Actions](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Actions)
+* [Test Data Usage](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Test-Data)
+* [Groovy Script Usage In TestCase](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Groovy-Execution)
+* [Reuse-Test](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Reuse-Test)
+* [Concept Of Iteration](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Iteration)
+* [Strategies](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Strategies)
+* [Recovery Handling](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Recovery-Handling)
+* [Grouping A TestCase](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Grouping)
+* [Test Execution](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Execution-Procedure)
+* [Reporting](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Test-Result)
+* [Sample Test Scripts](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Sample-Scripts)
+* [Troubleshooting](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Trouble-Shooting)
