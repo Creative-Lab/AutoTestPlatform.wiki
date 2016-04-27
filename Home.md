@@ -1,4 +1,4 @@
-Welcome to the Jabong_GenericTestAutomationFramework wiki!
+Welcome to the GenericTestAutomationFramework wiki!
 
 * [Overview](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Overview)
 * [Setup Requirements](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/System-Requirements)
