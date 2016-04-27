@@ -1,3 +1,0 @@
-* Log
-* xml
-* Report format
