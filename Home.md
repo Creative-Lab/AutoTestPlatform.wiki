@@ -3,7 +3,7 @@ Welcome to the GenericTestAutomationFramework wiki!
 * [Overview](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Overview)
 * [Setup Requirements](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/System-Requirements)
 * [Architecture](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Framework-Structure)
-* [TestCase Structuring](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Test-Case-Creation-Model)
+* [TestCase Structuring](https://github.com/Creative-Lab/AutoTestPlatform/wiki/Test-Case-Creation-Model)
 * [Writing First Test Case](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Write-Test-Case)
 * [Object Repository](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Object-Repository)
 * [Usage Of Dynamic Objects](https://github.com/jabong/Jabong_GenericTestAutomationFramework/wiki/Dynamic-Objects)
